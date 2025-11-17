@@ -45,7 +45,7 @@ public class App {
             consumers.add(c);
         }
 
-        System.out.println("=== INICIO SIMULACIÓN PRODUCTOR-CONSUMIDOR ===");
+        System.out.println(" INICIO SIMULACIÓN PRODUCTOR-CONSUMIDOR");
         System.out.println(
                 "Capacidad buffer=" + bufferCapacity +
                         ", productores=" + numProducers +
