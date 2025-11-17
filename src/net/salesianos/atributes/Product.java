@@ -2,38 +2,18 @@ package atributes;
 
 public class Product {
 
-    private final String producerId;
-    private final int productId;
+    private final int id;
     private final String type;
-    private final long productionTimeMs;
+    private final String producer;
 
-    public Product(String producerId, int productId, String type, long productionTimeMs) {
-        this.producerId = producerId;
-        this.productId = productId;
+    public Product(int id, String type, String producer) {
+        this.id = id;
         this.type = type;
-        this.productionTimeMs = productionTimeMs;
-    }
-
-    public String getProducerId() {
-        return producerId;
-    }
-
-    public int getProductId() {
-        return productId;
-    }
-
-    public String getType() {
-        return type;
-    }
-
-    public long getProductionTimeMs() {
-        return productionTimeMs;
+        this.producer = producer;
     }
 
     @Override
     public String toString() {
-        return String.format("Product{id=%d, type=%s, from=%s, prodTime=%dms}",
-                productId, type, producerId, productionTimeMs);
+        return "Producto{id=" + id + ", tipo=" + type + ", productor=" + producer + "}";
     }
-
 }
