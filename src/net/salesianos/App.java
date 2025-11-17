@@ -17,7 +17,7 @@ public class App {
         Producer producer = new Producer("Productor-1", 5, productTypes, storage, config);
         Consumer consumer = new Consumer("Consumidor-1", storage, 5, config);
 
-        System.out.println("=== INICIO EXPERIMENTO DOS ===");
+        System.out.println("INICIO EXPERIMENTO DOS");
 
         producer.start();
         consumer.start();
@@ -25,7 +25,7 @@ public class App {
         producer.join();
         consumer.join();
 
-        System.out.println("=== FIN EXPERIMENTO DOS ===");
+        System.out.println("FIN DEL EXPERIMENTO DOS ");
         System.out.println("Total producidos = " + storage.getTotalProduced());
         System.out.println("Total consumidos = " + storage.getTotalConsumed());
     }
